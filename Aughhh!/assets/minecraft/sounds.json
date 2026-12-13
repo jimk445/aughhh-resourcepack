@@ -1,0 +1,16 @@
+{
+  "entity.player.death": {
+    "replace": true,
+    "subtitle": "Player dies",
+    "sounds": [
+      "custom/aughhhdeath"
+    ]
+  },
+  "entity.player.hurt": {
+    "replace": true,
+    "subtitle": "Player hurts",
+    "sounds": [
+      "custom/aughhhhurt"
+    ]
+  }
+}
